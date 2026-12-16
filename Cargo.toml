@@ -31,11 +31,11 @@ tokio-util = { version = "0.7", features = ["rt"] }
 # Web
 axum = "0.8"
 tower = "0.5"
-tower-http = { version = "0.6", features = ["cors", "trace", "normalize-path"] }
+tower-http = { version = "0.7", features = ["cors", "trace", "normalize-path"] }
 # Serialization
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-bincode = "1"
+bincode = "3"
 # TLS
 rustls = { version = "0.23", default-features = false, features = ["ring", "tls12", "logging", "std"] }
 tokio-rustls = "0.26"
@@ -59,18 +59,18 @@ uuid = { version = "1", features = ["v4", "v5", "serde"] }
 chrono = { version = "0.4", features = ["serde"] }
 parking_lot = "0.12"
 arc-swap = "1"
-base64 = "0.22"
+base64 = "0.23"
 hex = "0.4"
-md-5 = "0.10"
+md-5 = "0.11"
 # XML
-quick-xml = "0.37"
+quick-xml = "0.42"
 regex = "1"
 glob = "0.3"
-aes = "0.8"
-cbc = "0.1"
-sha2 = "0.10"
-hmac = "0.12"
-pbkdf2 = { version = "0.12", features = ["hmac"] }
+aes = "0.9"
+cbc = "0.2"
+sha2 = "0.11"
+hmac = "0.13"
+pbkdf2 = { version = "0.13", features = ["hmac"] }
 
 # Shared NZB crates (published on crates.io)
 nzb-nntp = "0.2.18"
