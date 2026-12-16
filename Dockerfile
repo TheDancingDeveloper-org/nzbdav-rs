@@ -1,4 +1,4 @@
-FROM rust:1.95.0-alpine3.21 AS builder
+FROM rust:1.100.1-alpine3.21 AS builder
 
 RUN apk add --no-cache musl-dev build-base openssl-dev openssl-libs-static git
 
@@ -40,7 +40,7 @@ RUN if [ "$RELEASE_OPTIMIZED" = "true" ]; then \
     fi && \
     cargo build --release -p nzbdav-app
 
-FROM alpine:3.21
+FROM alpine:3.24
 
 RUN apk add --no-cache ca-certificates curl
 
