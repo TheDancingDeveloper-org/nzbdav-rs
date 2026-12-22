@@ -2,7 +2,7 @@
 # Baked-in scripts work around the host/container path mismatch when this
 # repo lives in a bind-mounted volume that the docker daemon can't see.
 
-FROM alpine:3.21
+FROM alpine:3.25
 
 RUN apk add --no-cache bash curl python3 jq fuse3 rclone grep
 
